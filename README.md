@@ -28,25 +28,39 @@ O sistema conta com um menu interativo no terminal e permite realizar as seguint
 
 ---
 
+## 🖥️ Demonstração
+
+![Menu principal do sistema](imagens/menu.png)
+
 ## 🚀 Como Executar
 
 ### Pré-requisitos
-* Compilador C instalado (`gcc`, `clang` ou ambiente de sua preferência).
 
-### Execução via Terminal
+- Compilador C instalado (`gcc` ou `clang`).
+
+### Execução via terminal
 
 1. Clone o repositório:
+
    ```bash
-   git clone [https://github.com/seu-usuario/concessionaria_em_C.git](https://github.com/seu-usuario/concessionaria_em_C.git)
-   
-Acesse o diretório do projeto:
-cd concessionaria_em_C
+   git clone https://github.com/Jotebs/concessionaria_em_C.git
+   cd concessionaria_em_C
+   ```
 
-Compile o código:
-gcc concessionaria.c -o concessionaria
+2. Compile o código:
 
-Execute o programa:
-./concessionaria
+   ```bash
+   gcc concessionaria.c -o concessionaria
+   ```
 
-📄 Licença
-Projeto desenvolvido para fins estritamente acadêmicos e educacionais.
+3. Execute o programa:
+
+   ```bash
+   ./concessionaria
+   ```
+
+   No Windows (PowerShell), use `.\concessionaria`.
+
+## 📄 Licença
+
+Distribuído sob a licença MIT. Projeto desenvolvido para fins acadêmicos e educacionais.
