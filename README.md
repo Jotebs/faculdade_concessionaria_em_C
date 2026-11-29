@@ -30,7 +30,7 @@ O sistema conta com um menu interativo no terminal e permite realizar as seguint
 
 ## 🖥️ Demonstração
 
-![Menu principal do sistema](imagens/menu.png)
+![Menu principal do sistema](imagens/menu.jpg)
 
 ## 🚀 Como Executar
 
